@@ -44,7 +44,16 @@ More recently, my research has focused on computation during natural behavior, w
  
 <font size="-1">(* equal contribution)</font>
 
-
+<tr>
+  <td class="pub_td1"><div class="teaser_img_div"><a href="https://www.biorxiv.org/content/10.64898/2026.11.13.766486v1.full.pdf"><img class="teaser_img" src="images/twin.png" /></a></div></td>
+  <td class="pub_td2"><b>A digital twin of freely moving mouse V1 learns a general
+visual code bridging classical physiology and active vision</b><br />
+		<div class='paper_metadata'>
+		<u>Marius Schneider*</u>,Yuchen Hou*, Cristopher M Niell, Michael Beyeler<br />	
+  	<i>bioRxiv.,</i> June 2026<br />		
+  	</div>
+<a href="https://www.biorxiv.org/content/10.64898/2026.11.13.766486v1.full.pdf">Preprint</a> | <a 
+</td></tr>
 	
 <tr>
   <td class="pub_td1"><div class="teaser_img_div"><a href="https://psyarxiv.com/wzvfh/"><img class="teaser_img" src="images/aperiodic2022.png" /></a></div></td>
@@ -64,7 +73,7 @@ href="https://github.com/SchneiderMarius/Brookshire_comment">Code</a> | <a href=
   <td class="pub_td2"><b>Visual Robustness and Neural Alignment in a Shared Foraging Task: The Mouse vs. AI Benchmark</b><br />
 		<div class='paper_metadata'>
 		<u>Marius Schneider*</u>, Joe Canzano*, Jing Peng*, Yuchen Hou*, Spencer LaVere Smith, Michael Beyeler<br />	
-  	<i>ArXiv-2509.,</i> September 2025<br />		
+  	<I>NeurIPS,</i> December 2026<br />		
   	</div>
 <a href="https://openreview.net/forum?id=fhaa8MaD9I">Paper</a> | <a 
 href="https://arxiv.org/abs/2509.14446">Whitepaper</a> | <a 
@@ -76,9 +85,9 @@ href="https://robustforaging.github.io/">Website</a> | <a href="https://bsky.app
   <td class="pub_td2"><b>Gaze shifts in freely moving mice comprise distinct head-eye coordination motifs</b><br />
 		<div class='paper_metadata'>
 		Yuchen Hou*,<u>Marius Schneider*</u>, Jhoseph Shin, Cristopher M Niell, Michael Beyeler<br />	
-  	<i>ArXiv-2509.,</i> June 2026<br />		
+  	<i>bioRxiv.,</i> June 2026<br />		
   	</div>
-<a href="https://www.biorxiv.org/content/10.64898/2026.06.13.732086v1.abstract">Preprint</a> | <a 
+<a href="https://www.biorxiv.org/content/10.64898/2026.06.13.732086v1.abstract">Preprint</a> 
 </td></tr>
 
 <tr>
