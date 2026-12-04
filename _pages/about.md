@@ -63,7 +63,7 @@ href="https://github.com/SchneiderMarius/Brookshire_comment">Code</a> | <a href=
   <td class="pub_td1"><div class="teaser_img_div"><a href="https://arxiv.org/abs/2509.14446"><img class="teaser_img" src="images/mouseVSai.png" /></a></div></td>
   <td class="pub_td2"><b>Visual Robustness and Neural Alignment in a Shared Foraging Task: The Mouse vs. AI Benchmark</b><br />
 		<div class='paper_metadata'>
-		<u>Marius Schneider</u>, Joe Canzano, Jing Peng, Yuchen Hou, Spencer LaVere Smith, Michael Beyeler<br />	
+		<u>Marius Schneider*</u>, Joe Canzano*, Jing Peng*, Yuchen Hou*, Spencer LaVere Smith, Michael Beyeler<br />	
   	<i>ArXiv-2509.,</i> September 2025<br />		
   	</div>
 <a href="https://openreview.net/forum?id=fhaa8MaD9I">Paper</a> | <a 
