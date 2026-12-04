@@ -49,7 +49,7 @@ More recently, my research has focused on computation during natural behavior, w
   <td class="pub_td2"><b>A digital twin of freely moving mouse V1 learns a general
 visual code bridging classical physiology and active vision</b><br />
 		<div class='paper_metadata'>
-		<u>Marius Schneider*</u>,Yuchen Hou*, Cristopher M Niell, Michael Beyeler<br />	
+		<u>Marius Schneider*</u>, Yuchen Hou*, Cristopher M Niell, Michael Beyeler<br />	
   	<i>bioRxiv.,</i> June 2026<br />		
   	</div>
 <a href="https://www.biorxiv.org/content/10.64898/2026.11.13.766486v1.full.pdf">Preprint</a>
