@@ -44,15 +44,41 @@ More recently, my research has focused on computation during natural behavior, w
  
 <font size="-1">(* equal contribution)</font>
 
+
+	
+<tr>
+  <td class="pub_td1"><div class="teaser_img_div"><a href="https://psyarxiv.com/wzvfh/"><img class="teaser_img" src="images/aperiodic2022.png" /></a></div></td>
+  <td class="pub_td2"><b>Do apparent rhythms in behaviour arise from aperiodic processes?</b><br />
+		<div class='paper_metadata'>
+		Martin Vinck, Cem Uran, <u>Marius Schneider</u> <br />	
+  	<i>Nature Human Behavior, November 2026.</i><br />
+  	</div>
+  <a href="https://www.nature.com/articles/s41562-026-02613-2">Paper</a> | <a 
+href="https://psyarxiv.com/wzvfh">Preprint</a> | <a 
+href="https://github.com/SchneiderMarius/Brookshire_comment">Code</a> | <a href="https://twitter.com/martin_a_vinck/status/1567542473638944768">Tweetprint</a> 
+</td></tr>
+	
+
 <tr>
   <td class="pub_td1"><div class="teaser_img_div"><a href="https://arxiv.org/abs/2509.14446"><img class="teaser_img" src="images/mouseVSai.png" /></a></div></td>
-  <td class="pub_td2"><b>Mouse vs. ai: A neuroethological benchmark for visual robustness and neural alignment</b><br />
+  <td class="pub_td2"><b>Visual Robustness and Neural Alignment in a Shared Foraging Task: The Mouse vs. AI Benchmark</b><br />
 		<div class='paper_metadata'>
 		<u>Marius Schneider</u>, Joe Canzano, Jing Peng, Yuchen Hou, Spencer LaVere Smith, Michael Beyeler<br />	
   	<i>ArXiv-2509.,</i> September 2025<br />		
   	</div>
-<a href="https://arxiv.org/abs/2509.14446">Whitepaper</a> | <a 
+<a href="https://openreview.net/forum?id=fhaa8MaD9I">Paper</a> | <a 
+href="https://arxiv.org/abs/2509.14446">Whitepaper</a> | <a 
 href="https://robustforaging.github.io/">Website</a> | <a href="https://bsky.app/profile/mariusschneider.bsky.social/post/3lzhjvxa4zk2h">Tweetprint</a> 
+</td></tr>
+
+<tr>
+  <td class="pub_td1"><div class="teaser_img_div"><a href="https://www.biorxiv.org/content/10.64898/2026.06.13.732086v1.abstract"><img class="teaser_img" src="images/gaze.png" /></a></div></td>
+  <td class="pub_td2"><b>Gaze shifts in freely moving mice comprise distinct head-eye coordination motifs</b><br />
+		<div class='paper_metadata'>
+		Yuchen Hou*,<u>Marius Schneider*</u>, Jhoseph Shin, Cristopher M Niell, Michael Beyeler<br />	
+  	<i>ArXiv-2509.,</i> June 2026<br />		
+  	</div>
+<a href="https://www.biorxiv.org/content/10.64898/2026.06.13.732086v1.abstract">Preprint</a> | <a 
 </td></tr>
 
 <tr>
@@ -136,18 +162,6 @@ href="https://twitter.com/ComputingCajal/status/1391306626645340163">Tweetprint<
   <a href="https://authors.elsevier.com/sd/article/S1053-8119(23)00407-X ">Paper</a>
 </td></tr>	
 
-	
-<tr>
-  <td class="pub_td1"><div class="teaser_img_div"><a href="https://psyarxiv.com/wzvfh/"><img class="teaser_img" src="images/aperiodic2022.png" /></a></div></td>
-  <td class="pub_td2"><b>Aperiodic processes explaining rhythms in behavior: A matter of false detection or definition?</b><br />
-		<div class='paper_metadata'>
-		Martin Vinck, Cem Uran, <u>Marius Schneider</u> <br />	
-  	<i>Nature Human Behavior, pending minor revision.</i><br />
-  	</div>
-  <a href="https://psyarxiv.com/wzvfh/">Paper</a> | <a 
-href="https://github.com/SchneiderMarius/Brookshire_comment">Code</a> | <a href="https://twitter.com/martin_a_vinck/status/1567542473638944768">Tweetprint</a> 
-</td></tr>
-	
 	
 <tr>
   <td class="pub_td1"><div class="teaser_img_div"><a href="https://www.biorxiv.org/content/10.1101/2023.04.08.535291"><img class="teaser_img" src="images/Onorato2023.png" /></a></div></td>
