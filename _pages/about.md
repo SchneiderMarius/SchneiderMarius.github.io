@@ -50,7 +50,7 @@ More recently, my research has focused on computation during natural behavior, w
 visual code bridging classical physiology and active vision</b><br />
 		<div class='paper_metadata'>
 		<u>Marius Schneider*</u>, Yuchen Hou*, Cristopher M Niell, Michael Beyeler<br />	
-  	<i>bioRxiv.,</i> June 2026<br />		
+  	<i>bioRxiv,</i> June 2026<br />		
   	</div>
 <a href="https://www.biorxiv.org/content/10.64898/2026.11.13.766486v1.full.pdf">Preprint</a>
 </td></tr>
@@ -85,7 +85,7 @@ href="https://robustforaging.github.io/">Website</a> | <a href="https://bsky.app
   <td class="pub_td2"><b>Gaze shifts in freely moving mice comprise distinct head-eye coordination motifs</b><br />
 		<div class='paper_metadata'>
 		Yuchen Hou*,<u>Marius Schneider*</u>, Jhoseph Shin, Cristopher M Niell, Michael Beyeler<br />	
-  	<i>bioRxiv.,</i> June 2026<br />		
+  	<i>bioRxiv,</i> June 2026<br />		
   	</div>
 <a href="https://www.biorxiv.org/content/10.64898/2026.06.13.732086v1.abstract">Preprint</a> 
 </td></tr>
